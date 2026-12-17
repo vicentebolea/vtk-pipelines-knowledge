@@ -33,7 +33,7 @@ def convert(cfg, project_path, raw_dir):
         entries.save(cfg.knowledge_dir, entries.Entry(
             project=project_path, job_id=r["job_id"], pipeline_id=r["pipeline_id"], ref=r["ref"],
             job_name=r["job_name"], platform=x.platform, error_type=x.error_type,
-            snippet=scrub(x.snippet), outcome=r["outcome"]))
+            snippet=scrub(x.snippet), outcome=r["outcome"], runner=r["runner"]))
         done += 1
         if done % 25 == 0:
             log.info("%d new entries", done)
