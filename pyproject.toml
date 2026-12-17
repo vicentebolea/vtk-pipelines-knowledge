@@ -6,7 +6,7 @@ requires-python = ">=3.10"
 dependencies = [
     # Shared entry format, extraction and corpus code. Bump together with EXTRACTION_VERSION.
     "instructor",
-    "pipelines-watch @ git+https://github.com/vicentebolea/gitlab-pipelines-watch@v0.3.0",
+    "pipelines-watch @ git+https://github.com/vicentebolea/gitlab-pipelines-watch@v0.4.0",
 ]
 
 [project.optional-dependencies]
